@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sundar Khanal</h1>
-<h3 align="center">MERN Stack Developer | React · Node.js · Next.js · TypeScript | Kathmandu, Nepal</h3>
+<h3 align="center">Full Stack Developer | React · Node.js · Next.js ·Nest Js · TypeScript | Kathmandu, Nepal</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sundarkhanal&label=Profile%20views&color=0e75b6&style=flat" alt="sundarkhanal" /> </p>
 
