@@ -6,7 +6,6 @@
 - 🔭 Currently building full-stack web applications with React, Next.js and Node.js
 - 🎓 Completed professional MERN Stack training at Broadway Infosys
 - 👯 Open to collaborate on Full Stack Projects
-- 💼 Actively looking for a MERN Stack Internship
 - 🌐 Portfolio: [www.sundarkhanal.com.np](http://www.sundarkhanal.com.np)
 - 📫 Reach me at **sundarkhanal62@gmail.com**
 
